@@ -7,3 +7,6 @@ node_modules/
 *.exe
 *.zip
 backend/.temp/
+
+backend/main
+backend/server
